@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kenneth Favour | Portfolio</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans selection:bg-blue-100">
+
+    <!-- Header: Responsive Text Sizes -->
+    <header class="bg-blue-700 text-white py-8 px-4 shadow-lg text-center">
+        <h1 class="text-3xl md:text-5xl font-extrabold tracking-tight">Kenneth Favour</h1>
+        <p class="mt-2 text-blue-100 text-sm md:text-base uppercase tracking-widest">Full Stack Developer</p>
+    </header>
+
+    <!-- Main Content: Responsive Flex/Grid -->
+    <div class="max-w-6xl mx-auto px-6 py-12 flex flex-col lg:flex-row gap-12">
+        
+        <!-- Sidebar: Tech Stack with Hover Effects -->
+        <aside class="w-full lg:w-1/3 order-2 lg:order-1">
+            <h2 class="text-2xl font-bold mb-6 text-slate-900 flex items-center gap-2">
+                <span class="w-8 h-1 bg-blue-600 rounded"></span>
+                Tech Stack
+            </h2>
+            <ul class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-4">
+                <!-- Hover Cards: Using transition, hover:scale, and hover:shadow -->
+                <li class="group p-4 bg-white rounded-xl shadow-sm border border-slate-200 transition-all duration-300 hover:scale-105 hover:shadow-md hover:border-blue-300 cursor-default">
+                    <strong class="block text-blue-600 mb-1 group-hover:text-blue-700 transition-colors">Frontend</strong>
+                    <span class="text-sm text-slate-600">HTML, CSS, JavaScript, React, UI/UX</span>
+                </li>
+                <li class="group p-4 bg-white rounded-xl shadow-sm border border-slate-200 transition-all duration-300 hover:scale-105 hover:shadow-md hover:border-blue-300 cursor-default">
+                    <strong class="block text-blue-600 mb-1 group-hover:text-blue-700 transition-colors">Backend</strong>
+                    <span class="text-sm text-slate-600">Node.js, Express, REST, APIs</span>
+                </li>
+                <li class="p-4 bg-white rounded-xl shadow-sm border border-slate-200 transition-all duration-300 hover:scale-105 hover:shadow-md hover:border-blue-300 cursor-default">
+                    <strong class="block text-blue-600 mb-1">Database</strong>
+                    <span class="text-sm text-slate-600">MongoDB, MySQL</span>
+                </li>
+                <li class="p-4 bg-white rounded-xl shadow-sm border border-slate-200 transition-all duration-300 hover:scale-105 hover:shadow-md hover:border-blue-300 cursor-default">
+                    <strong class="block text-blue-600 mb-1">Tools</strong>
+                    <span class="text-sm text-slate-600">Git, GitHub, VSCode</span>
+                </li>
+            </ul>
+        </aside>
+
+        <!-- Main: About Me -->
+        <main class="w-full lg:w-2/3 order-1 lg:order-2">
+            <h2 class="text-3xl font-black mb-8 text-slate-900 border-b-4 border-blue-600 inline-block pb-1">About Me</h2>
+            <div class="space-y-6 text-lg text-slate-600 leading-relaxed text-justify md:text-left">
+                <p>I’m a <span class="font-semibold text-slate-900">Full Stack Developer</span> passionate about building scalable, high-performance web applications that deliver real value to users. I enjoy transforming ideas into complete digital products, handling everything from crafting intuitive user interfaces to developing secure backend systems.</p>
+                <p>On the frontend, I focus on building responsive, accessible, and visually engaging experiences. On the backend, I design clean architectures, develop reliable APIs, and ensure systems are optimized for scalability and security.</p>
+                <p>I thrive in collaborative environments and am comfortable taking ownership of projects from concept to deployment. Always eager to learn and grow, I’m driven by the challenge of solving complex problems and making a meaningful impact.</p>
+            </div>
+        </main>
+    </div>
+
+    <!-- Footer: Responsive Layout -->
+    <footer class="bg-slate-900 text-white pt-16 pb-8">
+        <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-10">
+            <div class="text-center md:text-left">
+                <h3 class="text-2xl font-bold mb-4 text-blue-400">Get in Touch</h3>
+                <div class="space-y-2 opacity-80">
+                    <p class="hover:text-blue-300 transition-colors">📞 <span class="ml-2">+234903302382</span></p>
+                    <p class="hover:text-blue-300 transition-colors">✉️ <span class="ml-2">Kennethfavour967@gmail.com</span></p>
+                </div>
+            </div>
+            
+            <!-- Quick Links / CTA -->
+            <div class="flex gap-4">
+                <a href="#" class="bg-blue-600 hover:bg-blue-500 px-6 py-3 rounded-full font-bold transition-all transform hover:-translate-y-1">Download CV</a>
+            </div>
+        </div>
+        <div class="max-w-6xl mx-auto px-6 mt-16 pt-8 border-t border-slate-800 text-center text-slate-500 text-sm">
+            &copy; 2026 Kenneth Favour. All rights reserved.
+        </div>
+    </footer>
+
+</body>
+</html>
